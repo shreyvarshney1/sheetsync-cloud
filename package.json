@@ -10,13 +10,13 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@tsndr/cloudflare-worker-jwt": "^3.2.3",
+		"@tsndr/cloudflare-worker-jwt": "^4.0.0",
 		"itty-router": "^5.0.24"
 	},
 	"devDependencies": {
-		"@cloudflare/workers-types": "^5.20261128.1",
-		"typescript": "^7.0.2",
+		"@cloudflare/workers-types": "^5.20261225.1",
+		"typescript": "^7.1.2",
 		"vitest": "^5.1.2",
-		"wrangler": "^4.169.0"
+		"wrangler": "^4.177.0"
 	}
 }
